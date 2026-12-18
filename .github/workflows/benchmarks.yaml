@@ -1,5 +1,5 @@
 # Runs the benchmark suite (bench/run.R) on x86-64 and arm64 runners, on
-# demand and weekly, and on demand the statistical scenarios
+# demand, and the statistical scenarios
 # (bench/scenarios/run.R, input suite), and uploads bench/results/ as an
 # artifact. The markdown
 # summary goes to the job summary. Informational only: no timing is checked
@@ -7,8 +7,6 @@
 # csv into vignettes/benchmark-results/ to refresh the benchmarks vignette.
 # Hosted runners share hardware, so expect noise between runs.
 on:
-  schedule:
-    - cron: "0 4 * * 6"
   workflow_dispatch:
     inputs:
       quick:
@@ -82,8 +80,7 @@ jobs:
           if [ -n "$SIZES" ]; then set -- "$@" --sizes "$SIZES"; fi
           Rscript "$@"
 
-      # The statistical scenarios (on demand only; the schedule leaves
-      # inputs.suite empty).
+      # The statistical scenarios.
       - name: Run the scenarios
         if: inputs.suite == 'scenarios' || inputs.suite == 'both'
         env:

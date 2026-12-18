@@ -5,8 +5,6 @@
 # tolerances of the comparisons with base R. The vignettes' code is run too
 # (woven by Sweave; the container has no LaTeX to make the PDFs).
 on:
-  schedule:
-    - cron: "11 5 * * 0"
   workflow_dispatch:
 
 name: noLD

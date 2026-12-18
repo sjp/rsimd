@@ -5,8 +5,6 @@
 # detected and pass the tier_emulation test subset. On a Cortex-A72 model
 # (no SVE) the package must choose neon and pass the quick subset.
 on:
-  schedule:
-    - cron: "53 5 * * 0"
   workflow_dispatch:
 
 name: emulation-qemu

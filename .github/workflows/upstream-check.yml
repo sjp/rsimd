@@ -3,8 +3,6 @@
 # library that is behind this opens an issue, or updates the open one when a
 # newer release has appeared since.
 on:
-  schedule:
-    - cron: "17 6 * * 1"
   workflow_dispatch:
 
 name: upstream-check

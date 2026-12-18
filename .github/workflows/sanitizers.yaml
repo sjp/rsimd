@@ -5,8 +5,6 @@
 # (tools/ci/test_tiers.sh runs it with NOT_CRAN=true), and the dispatch
 # tests run once per tier as the default. Any sanitizer report fails the job.
 on:
-  schedule:
-    - cron: "41 3 * * *"
   workflow_dispatch:
 
 name: sanitizers

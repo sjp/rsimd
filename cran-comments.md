@@ -24,7 +24,7 @@ expect it to raise.
   check --as-cran with `_R_CHECK_CRAN_INCOMING_REMOTE_`, the PDF manual and a
   spelling check, and a check without the suggested packages. Both pass on
   the release commit.
-* GitHub Actions, scheduled: ASan/UBSan (R-hub's gcc-asan, clang-asan and
+* GitHub Actions, run on demand: ASan/UBSan (R-hub's gcc-asan, clang-asan and
   clang-ubsan containers, every tier), valgrind (avx2 and none tiers; valgrind
   does not emulate AVX-512), an R built without long double (noLD, every
   tier), Intel SDE (AVX-512 on Sapphire Rapids and Ice Lake; SSE-only Merom)

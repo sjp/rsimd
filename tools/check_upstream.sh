@@ -8,7 +8,7 @@
 #
 #   <name> <vendored version> <newest release> <repository> <current|behind>
 #
-# The upstream-check.yml workflow runs this weekly and opens an issue for
+# The upstream-check.yml workflow (run on demand) runs this and opens an issue for
 # each library that is behind. To update, follow tools/vendor_simde.sh or
 # tools/vendor_sleef.sh.
 #
